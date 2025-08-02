@@ -2,6 +2,8 @@
 
 Este proyecto fue desarrollado como parte del **Challenge: Secret Friend** del programa **Oracle Next Education + Alura Latam**.
 
+🔗 **[Ver proyecto en vivo](https://kateclysm.github.io/ONE_Challenge_Amigo_secreto/)**
+
 ## 🧩 Descripción
 
 Una aplicación web simple que permite crear una lista de nombres y seleccionar aleatoriamente un "amigo secreto". Los usuarios pueden agregar participantes y realizar el sorteo con un solo clic. Ideal para eventos, juegos y dinámicas grupales.
